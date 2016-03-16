@@ -21,9 +21,10 @@
 # Venue
 
 - Contacted locations:
-  - [x] <http://co-up.de/contact.html>
-  - [x] **<http://www.thoughtworks.com/locations/berlin>**
-  - [x] <https://launchco.com/>
+  - [x] **<http://www.thoughtworks.com/locations/berlin>** confirmed, but date not saved
+  - [x] <https://www.in-berlin.de/> fallback, wenn date not saved
+  - [ ] <https://launchco.com/>
+  - [ ] <http://co-up.de/contact.html>
 
 
 # 2015
