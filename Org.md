@@ -6,7 +6,7 @@
 - [x] Vimberlin Site
 - [ ] Programming Language Usergroups (Python, Ruby, PHP, Javascript etc.)
     - [ ] Berlin
-      - [ ] ruby
+      - [x] ruby
       - [ ] python
       - [ ] JavaScript
       - [ ] PHP
