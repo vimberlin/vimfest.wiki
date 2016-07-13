@@ -23,6 +23,7 @@ In less then 2 months it's finally time for vimfest. In order to know how many p
 
 ### Stay connected:
  
+- homepage: http://vimfest.de
 - mail: https://groups.google.com/group/vimberlin/
 - twitter: https://twitter.com/vim_fest
 - newsletter: http://eepurl.com/b4aJxP
