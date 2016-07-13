@@ -8,8 +8,8 @@ rock, and writing plugins that rock. And also: other useful tools with vim
 keybindings, like `mutt` or `newsbeuter`. What ever you're interested in:
 Vimfest Berlin is an open space, everything is up to you!
 
-So don't hesitate, and save the date: **10 – 11 October** in Berlin: Be with us
-and join the very first Vimfest – try, learn and talk about the editor we all
+So don't hesitate, and save the date: **16 – 18 September** in Berlin: Be with us
+and join the second Vimfest – try, learn and talk about the editor we all
 love.
 
 Ain't enough? Wait, there's more.
