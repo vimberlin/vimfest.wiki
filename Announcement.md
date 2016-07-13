@@ -16,12 +16,12 @@ and join the second Vimfest – try, learn and talk about the editor we all
 love.
 
 
-h3. Signup
+### Signup
 
 In less then 2 months it's finally time for vimfest. In order to know how many people will be there, I need your your confirmation under https://vimfest.titanpad.com/2016.
 
 
-h3. Stay connected:
+### Stay connected:
  
 - mail: https://groups.google.com/group/vimberlin/
 - twitter: https://twitter.com/vim_fest
