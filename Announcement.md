@@ -18,8 +18,8 @@ love.
 
 Stay connected:
  
-mail: https://groups.google.com/group/vimberlin/
-twitter: https://twitter.com/vim_fest
-newsletter: http://eepurl.com/b4aJxP
-facebook: https://www.facebook.com/vimfestberlin/
-github: https://github.com/vimberlin/vimfest
+- mail: https://groups.google.com/group/vimberlin/
+- twitter: https://twitter.com/vim_fest
+- newsletter: http://eepurl.com/b4aJxP
+- facebook: https://www.facebook.com/vimfestberlin/
+- github: https://github.com/vimberlin/vimfest
