@@ -1,4 +1,4 @@
-Vimfest Berlin 2016 is the first community-driven [Vim] "[Hackathon]", happening
+Vimfest Berlin 2016 is the first community-driven [Vim](http://www.vim.org/) "[Hackathon](http://en.wikipedia.org/wiki/Hackathon)", happening
 the weekend of 16 – 18 September in Berlin, organized by the
 [Vim Berlin user group](http://vimberlin.de/) and Vim enthusiasts from other cities.
 
