@@ -14,3 +14,12 @@ What ever you're interested in: Vimfest Berlin is an open space, everything is u
 So don't hesitate, and save the date: **16 – 18 September** in Berlin: Be with us
 and join the second Vimfest – try, learn and talk about the editor we all
 love.
+
+
+Stay connected:
+ 
+mail: https://groups.google.com/group/vimberlin/
+twitter: https://twitter.com/vim_fest
+newsletter: http://eepurl.com/b4aJxP
+facebook: https://www.facebook.com/vimfestberlin/
+github: https://github.com/vimberlin/vimfest
