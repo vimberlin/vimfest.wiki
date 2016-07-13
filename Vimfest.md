@@ -17,7 +17,7 @@ Ain't enough? Wait, there's more.
 Berlin is a great place that has a lot to offer. Once having many Vim lovers
 and interested people united at one place, we'll use the opportunity and,
 guided by our locals, go find some of the most interesting buffers of Berlin
-and celebrate Vim a bit at Saturday night.
+and celebrate Vim a bit at Friday + Saturday night.
 
 -- Matthias Günther and Tim Quellmalz
 
