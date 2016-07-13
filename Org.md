@@ -5,11 +5,11 @@
 - [x] Vimberlin Twitter
 - [x] Vimberlin Site
 - [ ] Programming Language Usergroups (Python, Ruby, PHP, Javascript etc.)
-    - [ ] Berlin
+    - [x] Berlin
       - [x] [ruby](http://www.rug-b.de/)
       - [x] [python](http://python-verband.org/mitmachen/ug/python-users-berlin)
       - [x] [JavaScript](http://berlinjs.org/)
-      - [ ] PHP
+      - [x] [PHP](http://www.bephpug.de/contact.html)
     - [ ] Leipzig
 - [ ] Hackerspaces
     - [ ] Berlin
