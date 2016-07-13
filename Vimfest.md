@@ -1,6 +1,6 @@
-Vimfest Berlin 2015 is the first community-driven [Vim] "[Hackathon]", happening
-the weekend of 10 – 11 October at [ThoughtWorks] in Berlin, organized by the
-[Vim Berlin] user group and Vim enthusiasts from other cities.
+Vimfest Berlin 2016 is the first community-driven [Vim] "[Hackathon]", happening
+the weekend of 16 – 18 September in Berlin, organized by the
+[Vim Berlin user group](http://vimberlin.de/) and Vim enthusiasts from other cities.
 
 We will spend the whole weekend on topics around the popular editor, such as:
 efficient ways of writing with Vim. Setting up `.vimrc`. Using plugins that
