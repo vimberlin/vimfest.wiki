@@ -7,7 +7,7 @@
 - [ ] Programming Language Usergroups (Python, Ruby, PHP, Javascript etc.)
     - [ ] Berlin
       - [x] [ruby](http://www.rug-b.de/)
-      - [ ] python
+      - [ ] [python](http://python-verband.org/mitmachen/ug/python-users-berlin)
       - [ ] JavaScript
       - [ ] PHP
     - [ ] Leipzig
