@@ -9,7 +9,7 @@
 - [ ] wenn alte Hasen lachen, sollte erklärt werden warum (Schreckt sonst die anderen ab)
 - [ ] Kuchen und Süßigkeiten kommen sehr gut an.
 - [ ] Obst und sonstige Sachen 
-- [ ] 3 Tage, ist besser für die Reisenden Leute (Freitag kennenlernen, Samstag Vorträge)
+- [x] 3 Tage, ist besser für die Reisenden Leute (Freitag kennenlernen, Samstag Vorträge)
 - [ ] Schilder und Notifications zum Fest (einer hält die Stellung)
 - [ ] mehr Knäle für Publicity machen
 - [ ] Gruppengröße von zehn Leuten ist super
