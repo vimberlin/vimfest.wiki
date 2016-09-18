@@ -87,6 +87,7 @@ http://codemonitoring.readthedocs.io/en/feature-first-import-mechanism/
 - [tpp](http://synflood.at/tpp.html) stands for text presentation program and is an ncurses-based
 presentation tool
 - [i3 dotfiles of zartstrom](https://github.com/zartstrom/dotfiles/tree/master/i3)
+- [i3 lock file](https://github.com/zartstrom/dotfiles/blob/master/i3/lock.sh)
 
 
 
