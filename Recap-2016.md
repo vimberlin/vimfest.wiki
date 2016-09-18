@@ -53,6 +53,7 @@ http://codemonitoring.readthedocs.io/en/feature-first-import-mechanism/
 - terminal w3m/lynx wrapper (cf.
     https://github.com/HerringtonDarkholme/w3m.vim ).
 - All firefox text fields are vim: https://github.com/ardagnir/pterosaur
+- slides-hack: https://github.com/justinmk/config/blob/master/.config/nvim/init.vim#L1289-L1334
 
 
 ## Dmitry Maksimov
