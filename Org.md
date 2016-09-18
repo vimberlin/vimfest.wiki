@@ -11,7 +11,7 @@
       - [x] [JavaScript](http://berlinjs.org/)
       - [x] [PHP](http://www.bephpug.de/contact.html)
     - [x] Leipzig
-- [] Hackerspaces
+- [ ] Hackerspaces
     - [x] Berlin
     - [ ] Leipzig
 - [x] Vim official mailinglist
