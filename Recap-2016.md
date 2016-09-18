@@ -105,3 +105,4 @@ presentation tool
 - rename string and filenames in python https://pypi.python.org/pypi/repren/0.3.8
   - https://github.com/jlevy/repren
 - [meld](http://meldmerge.org/) a visual diff and merge tool
+- [git-lfs](https://git-lfs.github.com/) Git Large File Storage (LFS) replaces large files such as audio samples, videos, datasets, and graphics with text pointers inside Git, while storing the file contents on a remote server like GitHub.com or GitHub Enterprise.
