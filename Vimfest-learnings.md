@@ -1,3 +1,9 @@
+# 2016
+
+- [ ] multiswitch for various devices in the beamer
+- [ ] more overview on the website
+- [ ] check the opening times of the restaurants
+
 # 2015
 - [x] Platz für Lunch im Vorfeld finden
 - [ ] Verlängerungsschnurren mitbringen
