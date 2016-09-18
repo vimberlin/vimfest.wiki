@@ -88,7 +88,7 @@ http://codemonitoring.readthedocs.io/en/feature-first-import-mechanism/
 presentation tool
 - [i3 dotfiles of zartstrom](https://github.com/zartstrom/dotfiles/tree/master/i3)
 - [i3 lock file](https://github.com/zartstrom/dotfiles/blob/master/i3/lock.sh)
-
+- [vim-startify](https://github.com/mhinz/vim-startify) this plugin provides a start screen for Vim and Neovim.
 
 
 ## Random
