@@ -12,7 +12,9 @@
 - Raum für max. 60 Personen
   -dann in User und Developer unterteilen
 - Track: Vim für Einsteiger, dass muss mehr kommuniziert werden
-- Idee: *Vim-style Party*
+- Ideen: 
+  - *Vim-style Party*
+  - Emacs-User einladen
 - VIPs
   - tpope
   - Andrew Radev
