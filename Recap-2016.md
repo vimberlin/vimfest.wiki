@@ -74,6 +74,7 @@ http://codemonitoring.readthedocs.io/en/feature-first-import-mechanism/
 - Spacemacs for Neovim  https://github.com/Tehnix/spaceneovim
 - [vim-commentary](https://github.com/tpope/vim-commentary "vim-commentary") comment things in vim
 - [rofi](https://github.com/DaveDavenport/rofi) A window switcher, run dialog and dmenu replacement
+- [useful zsh aliases](https://github.com/blueyed/oh-my-zsh/blob/d4b29c19988e8dc5e81f8c90f288d5d546f8bdf8/zshrc#L368-L381)
 
 
 ## Sven Guckes
