@@ -104,3 +104,4 @@ presentation tool
   - http://www.ghacks.net/2016/07/01/vimfx-improve-firefox-keyboard-use/
 - rename string and filenames in python https://pypi.python.org/pypi/repren/0.3.8
   - https://github.com/jlevy/repren
+- [meld](http://meldmerge.org/) a visual diff and merge tool
