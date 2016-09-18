@@ -3,14 +3,20 @@
   - CFP Start: Now
   - CFP Ende: Juni
   - Plugin Liste von jeden Teilnehmer
+  - Artikel beschreiben, was rein muss
+  - email angeben
 - Themen:
   - Testing VimScript [@wikimatze]
 - Registrierung wieder über doodle
-- Essensplanung
+- Essensplanung: 
 - Raum für max. 60 Personen
   -dann in User und Developer unterteilen
-
-
+- Track: Vim für Einsteiger, dass muss mehr kommuniziert werden
+- Idee: *Vim-style Party*
+- VIPs
+  - tpope
+  - Andrew Radev
+  - Drew Neil
 
 # Sven ideas
    
