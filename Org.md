@@ -10,12 +10,12 @@
       - [x] [python](http://python-verband.org/mitmachen/ug/python-users-berlin)
       - [x] [JavaScript](http://berlinjs.org/)
       - [x] [PHP](http://www.bephpug.de/contact.html)
+    - [x] Leipzig
+- [] Hackerspaces
+    - [x] Berlin
     - [ ] Leipzig
-- [ ] Hackerspaces
-    - [ ] Berlin
-    - [ ] Leipzig
-- [ ] Vim official mailinglist
-- [ ] Freenode #vim
+- [x] Vim official mailinglist
+- [x] Freenode #vim
 
 
 # Venue
