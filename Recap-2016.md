@@ -72,7 +72,7 @@ http://codemonitoring.readthedocs.io/en/feature-first-import-mechanism/
 - running test with one keystroke for many programming languages https://github.com/janko-m/vim-test
 - Spacemacs for Neovim  https://github.com/Tehnix/spaceneovim
 - [vim-commentary](https://github.com/tpope/vim-commentary "vim-commentary") comment things in vim
--
+- [rofi](https://github.com/DaveDavenport/rofi) A window switcher, run dialog and dmenu replacement
 
 
 ## Sven Guckes
