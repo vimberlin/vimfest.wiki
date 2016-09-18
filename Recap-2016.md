@@ -84,6 +84,10 @@ http://codemonitoring.readthedocs.io/en/feature-first-import-mechanism/
 - [FiveFilters Fulltext RSS](http://fivefilters.org/content-only/)
 - Book about git http://gitbu.ch/
 - Book about zsh http://gitbu.ch/
+- [tpp](http://synflood.at/tpp.html) stands for text presentation program and is an ncurses-based
+presentation tool
+- [i3 dotfiles of zartstrom](https://github.com/zartstrom/dotfiles/tree/master/i3)
+
 
 
 ## Random
