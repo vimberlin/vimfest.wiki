@@ -1,4 +1,19 @@
-  VimFest 2017:
+- **Datum**: 22.09 - 24.09
+- CFP: Deadline für Vorträge 
+  - CFP Start: Now
+  - CFP Ende: Juni
+  - Plugin Liste von jeden Teilnehmer
+- Themen:
+  - Testing VimScript [@wikimatze]
+- Registrierung wieder über doodle
+- Essensplanung
+- Raum für max. 60 Personen
+  -dann in User und Developer unterteilen
+
+
+
+# Sven ideas
+   
   accomodation+talks at a conference hotel
   sightseeing tour of berlin incl
   visit of parliament (reichstag)
