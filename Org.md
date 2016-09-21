@@ -1,5 +1,36 @@
 # Announcements on different platforms
 
+- [] Vimberlin Mailing List
+- [] Vimberlin Mailchimp
+- [] Vimberlin Twitter
+- [] Vimberlin Site
+- [ ] Programming Language Usergroups (Python, Ruby, PHP, Javascript etc.)
+    - [] Berlin
+      - [] [ruby](http://www.rug-b.de/)
+      - [] [python](http://python-verband.org/mitmachen/ug/python-users-berlin)
+      - [] [JavaScript](http://berlinjs.org/)
+      - [] [PHP](http://www.bephpug.de/contact.html)
+    - [] Leipzig
+- [ ] Hackerspaces
+    - [] Berlin
+    - [ ] Leipzig
+- [] Vim official mailinglist
+- [] Ask Bram to make the announcement
+- [] Freenode #vim
+
+
+# Venue
+
+- Contacted locations:
+  - [] <https://www.c-base.org/> - eventuell mehr Platz und mehr Leute
+  - [] **<http://www.thoughtworks.com/locations/berlin>** confirmed, but date not saved
+  - [] <https://www.in-berlin.de/> fallback, wenn date not saved
+  - [ ] <https://launchco.com/>
+  - [ ] <http://co-up.de/contact.html>
+
+
+# 2016
+
 - [x] Vimberlin Mailing List
 - [x] Vimberlin Mailchimp
 - [x] Vimberlin Twitter
