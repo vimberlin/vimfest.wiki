@@ -1,9 +1,9 @@
 # Announcements on different platforms
 
-- [] Vimberlin Mailing List
-- [] Vimberlin Mailchimp
-- [] Vimberlin Twitter
-- [] Vimberlin Site
+- [ ] Vimberlin Mailing List
+- [ ] Vimberlin Mailchimp
+- [ ] Vimberlin Twitter
+- [ ] Vimberlin Site
 - [ ] Programming Language Usergroups (Python, Ruby, PHP, Javascript etc.)
     - [] Berlin
       - [] [ruby](http://www.rug-b.de/)
@@ -14,9 +14,9 @@
 - [ ] Hackerspaces
     - [] Berlin
     - [ ] Leipzig
-- [] Vim official mailinglist
-- [] Ask Bram to make the announcement
-- [] Freenode #vim
+- [ ] Vim official mailinglist
+- [ ] Ask Bram to make the announcement
+- [ ] Freenode #vim
 
 
 # Venue
