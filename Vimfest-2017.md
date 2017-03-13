@@ -31,3 +31,7 @@
   price: 423€ (for students, early bird)
 
 habe ich noch was vergessen?  drugs+hookers?
+
+# Locations
+
+- http://factoryberlin.com/your-event-at-factory/
