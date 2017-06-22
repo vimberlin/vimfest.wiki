@@ -20,6 +20,15 @@
   - Andrew Radev
   - Drew Neil
 
+
+# Confirm speakers
+
+- Ankanna [ ]
+- Matt Behrens [x]
+- Daniel Siepmann [ ]
+- Matthias Günther [x]
+
+
 # Sven ideas
    
   accomodation+talks at a conference hotel
