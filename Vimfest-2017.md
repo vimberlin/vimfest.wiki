@@ -23,10 +23,10 @@
 
 # Confirm speakers
 
-- Ankanna [ ]
-- Matt Behrens [x]
-- Daniel Siepmann [ ]
-- Matthias Günther [x]
+- [ ] Ankanna
+- [x] Matt Behrens 
+- [ ] Daniel Siepmann
+- [x] Matthias Günther 
 
 
 # Sven ideas
