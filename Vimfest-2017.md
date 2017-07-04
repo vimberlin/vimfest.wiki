@@ -1,6 +1,6 @@
 - **Datum**: 22.09 - 24.09
 - CFP: Deadline für Vorträge 
-  - [x]CFP Start: Now
+  - [x] CFP Start: Now
   - [ ] CFP Ende: 30. Juni
   - Plugin Liste von jeden Teilnehmer
   - Artikel beschreiben, was rein muss
