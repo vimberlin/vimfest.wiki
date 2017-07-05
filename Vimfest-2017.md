@@ -25,8 +25,10 @@
 
 - [ ] Ankanna
 - [x] Matt Behrens 
-- [ ] Daniel Siepmann
+- [x] Daniel Siepmann
 - [x] Matthias Günther 
+- [ ] Dan Leech
+- [ ] justinmk
 
 
 # Sven ideas
