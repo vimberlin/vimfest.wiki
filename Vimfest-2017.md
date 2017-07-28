@@ -1,13 +1,11 @@
 - **Datum**: 22.09 - 24.09
 - CFP: Deadline für Vorträge 
   - [x] CFP Start: Now
-  - [ ] CFP Ende: 30. Juni
+  - [x] CFP Ende: 30. Juni
   - Plugin Liste von jeden Teilnehmer
   - Artikel beschreiben, was rein muss
   - email angeben
-- Themen:
-  - Testing VimScript [@wikimatze]
-- [ ] Registrierung wieder über doodle: http://doodle.com/poll/dadrizhcp9uevde8
+- [x] Registrierung wieder über doodle: http://doodle.com/poll/dadrizhcp9uevde8
 - [ ] Essensplanung
 - [ ] Raum für max. 60 Personen
   - dann in User und Developer unterteilen
@@ -29,7 +27,7 @@
 - [x] Matthias Günther 
 - [ ] Dan Leech
 - [ ] justinmk
-- [ ] ask jovicailic.org
+- [x] ask jovicailic.org
 
 
 # Confirm visitors
