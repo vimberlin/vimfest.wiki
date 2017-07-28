@@ -21,7 +21,7 @@
 
 # Confirm speakers
 
-- -[ ] Ankanna-
+- [ ] Ankanna - still not confirmed, consider to delete him
 - [x] Matt Behrens 
 - [x] Daniel Siepmann
 - [x] Matthias Günther 
