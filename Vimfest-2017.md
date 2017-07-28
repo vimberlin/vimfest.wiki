@@ -14,7 +14,7 @@
   - *Vim-style Party*
   - Emacs-User einladen
 - [ ] VIPs:
-  - tpope
+  - [x] tpope
   - [x] Andrew Radev
   - [x] Drew Neil
 
