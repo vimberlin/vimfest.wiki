@@ -15,7 +15,7 @@
   - Emacs-User einladen
 - [ ] VIPs:
   - tpope
-  - Andrew Radev
+  - [x] Andrew Radev
   - [x] Drew Neil
 
 
