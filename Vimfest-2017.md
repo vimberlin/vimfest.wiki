@@ -16,7 +16,7 @@
 - [ ] VIPs:
   - tpope
   - Andrew Radev
-  - Drew Neil
+  - [x] Drew Neil
 
 
 # Confirm speakers
