@@ -21,12 +21,12 @@
 
 # Confirm speakers
 
-- [ ] Ankanna
+- -[ ] Ankanna-
 - [x] Matt Behrens 
 - [x] Daniel Siepmann
 - [x] Matthias Günther 
-- [ ] Dan Leech
-- [ ] justinmk
+- [x] Dan Leech
+- [x] justinmk
 - [x] ask jovicailic.org
 
 
