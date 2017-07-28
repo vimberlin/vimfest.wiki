@@ -30,10 +30,6 @@
 - [x] ask jovicailic.org
 
 
-# Confirm visitors
-
-- http://doodle.com/poll/dadrizhcp9uevde8
-
 # Sven ideas
    
   accomodation+talks at a conference hotel
