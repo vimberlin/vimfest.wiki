@@ -1,3 +1,10 @@
+# 2017
+
+- [ ] remote talks more interactively? 
+- [ ] limit talks to half an hour, maybe one or two keynotes of 45min? -> allows for more in depth discussions in between
+- [ ] recruit two session chairs from the participants? on the one hand a bit of overkill, on the other hand it takes pressure off the organizers
+
+
 # 2016
 
 - [ ] multiswitch for various devices in the beamer
