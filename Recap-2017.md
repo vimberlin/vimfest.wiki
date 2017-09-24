@@ -39,7 +39,7 @@ link](https://docs.google.com/presentation/d/1is1VNhquIW6qEEeL9U6VvxXVkDmqj6gqib
 [Jaysinh Shukla](https://github.com/ultimatecoder "Jaysinh Shukla")
 
 - [presentation
-link](https://docs.google.com/presentation/d/1rbX_P61R7kFfABUWPfTTr0eJTap3FsDOZz2vIq_u_Zw/edit?usp=sharing "presentation link")<`0`>
+link](https://docs.google.com/presentation/d/1rbX_P61R7kFfABUWPfTTr0eJTap3FsDOZz2vIq_u_Zw/edit?usp=sharing "presentation link")
 
 
 ## Wolfgang Mehner
