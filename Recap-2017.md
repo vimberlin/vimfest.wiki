@@ -31,6 +31,7 @@ link](https://docs.google.com/presentation/d/1is1VNhquIW6qEEeL9U6VvxXVkDmqj6gqib
 [Sven Guckes](http://www.guckes.net/ "Sven Guckes")
 
 - [a terminal with the name cancer](https://github.com/meh/cancer "a terminal with the name cancer")
+- [vim-ditto](https://github.com/dbmrq/vim-ditto "vim-ditto"): stop repeating yourself
 
 
 ## Jaysinh Shukla
