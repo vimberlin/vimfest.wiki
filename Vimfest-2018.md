@@ -5,14 +5,16 @@
 - [ ] Raum für max. 60 Personen
   - dann in User und Developer unterteilen
 - [ ] Track: Vim für Einsteiger, dass muss mehr kommuniziert werden
+
 - Ideen: 
   - *Vim-style Party*
   - Emacs-User einladen
 - [ ] VIPs:
   - TBD
+
 - Announcing
   - https://www.reddit.com/r/vim
-  - Write Bram for https://vim.sourceforge.io/
+  - Write Bram for https://www.vim.org/
   - https://twitter.com/Neovim
 
 
