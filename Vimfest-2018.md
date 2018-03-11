@@ -1,5 +1,5 @@
 - **Datum**: TBD
-- CFP: Template under https://github.com/vimberlin/vimfest/issues/3
+- [x] CFP: Template under https://github.com/vimberlin/vimfest/issues/3
 - [ ] Registrierung wieder über doodle: TBD update ling http://doodle.com/poll/dadrizhcp9uevde8
 - [ ] Essensplanung
 - [ ] Raum für max. 60 Personen
